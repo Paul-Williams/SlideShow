@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net7.0-windows10.0.17763.0</TargetFramework>
+    <TargetFramework>net11.0-windows10.0.17763.0</TargetFramework>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -22,7 +22,7 @@
 
   <ItemGroup>
     <Reference Include="PW.WebP">
-      <HintPath>C:\Repos\tfs\Class Libraries\PW.WebP\PW.WebP\bin\Release\PW.WebP.dll</HintPath>
+      <HintPath>..\..\..\..\Bin\PW.WebP.dll</HintPath>
     </Reference>
   </ItemGroup>
 
